@@ -1,5 +1,7 @@
 # llm-toolchain
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/llm-toolchain&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/llm-toolchain&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/llm-toolchain&ref=main&action=deploy)
+
 A Hanzo Base-native Go service binary that replaces **four** console tRPC routers
 with native ZAP capability RPC:
 
