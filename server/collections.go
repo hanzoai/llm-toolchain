@@ -1,8 +1,8 @@
 package server
 
 import (
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/base/tools/hook"
+	"hanzo.ai/base/core"
+	"hanzo.ai/base/tools/hook"
 )
 
 // Collection names — the four Base collections backing this service, one per

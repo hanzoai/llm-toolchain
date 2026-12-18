@@ -25,12 +25,12 @@ import (
 	"log"
 	"os"
 
-	"github.com/hanzoai/base"
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/base/plugins/vault"
-	"github.com/hanzoai/base/tools/hook"
-	luxlog "github.com/luxfi/log"
-	zaplib "github.com/luxfi/zap"
+	"hanzo.ai/base"
+	"hanzo.ai/base/core"
+	"hanzo.ai/base/plugins/vault"
+	"hanzo.ai/base/tools/hook"
+	luxlog "lux.network/log"
+	zaplib "lux.network/zap"
 	zcap "github.com/zap-proto/go/cap"
 
 	"github.com/hanzoai/llm-toolchain/server"

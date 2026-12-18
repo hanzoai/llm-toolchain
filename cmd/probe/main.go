@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	zaplib "github.com/luxfi/zap"
+	zaplib "lux.network/zap"
 
 	gen "github.com/hanzoai/llm-toolchain/gen"
 	"github.com/hanzoai/llm-toolchain/server"
